@@ -1,0 +1,10 @@
+.nav-container{
+   width: 100%;
+   /* background-color: aqua;  */
+   height: 80px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   padding: 2rem;
+   box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
+}

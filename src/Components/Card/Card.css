@@ -1,0 +1,47 @@
+.card-container{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 3px;
+    /* position: relative; */
+    /* z-index: 10; */
+}
+
+.card-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dropdown-container{
+    position: relative;
+}
+
+.dropdown-card{
+    background-color: #f8f8f8;
+    width: 120px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+
+.card-header .fa-ellipsis{
+    opacity: 0;
+    transition: 200ms;
+}
+
+.card-header:hover .fa-ellipsis{
+    opacity: 1;
+}
+
+.due-date{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: grey;
+    font-size: 12px;
+}

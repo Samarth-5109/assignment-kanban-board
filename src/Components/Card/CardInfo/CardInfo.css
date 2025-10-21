@@ -1,0 +1,59 @@
+.cardinfo{
+    padding: 30px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 600px;
+}
+
+.cardinfo-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cardinfo-box-title{
+    font-weight: bold;
+    font-size: 1.3rem;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.addTask-box{
+    width: fit-content;
+}
+
+.addTask-box input{
+    outline: none;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding:10px;
+    font-size: 1rem;
+}
+
+.cardinfo-labels{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cardinfo-label-colors{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.cardinfo-label-colors li{
+    list-style: none;
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    transition: 200ms;
+}
+
+.cardinfo-label-colors .active{
+    border: 3px solid yellow;
+}
